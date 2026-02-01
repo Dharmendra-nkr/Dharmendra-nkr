@@ -1,6 +1,7 @@
 # 💫 About Me:
 M.Sc Data Science student @ Amrita Vishwa Vidyapeetham. I build solutions at the intersection of AI/ML and web development. My primary interest is in AI automation and AI agent development. Open to collaboration!<br>
 
+![mariocoding](https://github.com/user-attachments/assets/c2ef5296-4309-4307-ab16-69ab68097e50)
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dharmendra.n.k.t) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/dharmendra-nkr) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nkrdharmendra@gmail.com) 
